@@ -1,0 +1,8 @@
+# Build do Rojo
+*.rbxl
+*.rbxlx
+*.rbxm
+build/
+# Sistema
+.DS_Store
+Thumbs.db
