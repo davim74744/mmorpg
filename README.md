@@ -29,3 +29,16 @@ AGENTS.md  -- regras para as IAs (Claude / Codex / Queridão)
 - Uma tarefa por vez, nunca duas IAs no mesmo script ao mesmo tempo.
 - Sempre testar com Play Solo antes do push.
 - `git pull` antes de começar, `git push` ao terminar uma tarefa.
+
+
+## Testar a expedição do Atlas
+
+Abra `Atlas-Copia1.rbxl` no Roblox Studio. Na pasta `mmorpg`, execute
+`rojo serve` e conecte o plugin Rojo ao lugar aberto. O mapa vem do
+`.rbxl` e os scripts da expedição vêm do Rojo. Use Play Solo para testar.
+
+O personagem nasce de frente para o Santuário. Consulte a mesa de expedição,
+siga as pedras douradas até o lago em B01 e as turquesa até a nascente em B02.
+Na nascente, o retorno rápido fica disponível após os dois registros.
+Também dá para voltar a pé. Conclua a expedição na mesa do Santuário.
+O progresso dura a sessão e atravessa o renascimento do personagem.
